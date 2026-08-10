@@ -1,0 +1,20 @@
+#This is the requirement.txt  file for setting up the project environment
+#To install all the required libraries with mentioned versions
+#run the following command, after uncommenting, in your terminal 
+# pip install -r requirements.txt
+ 
+ 
+joblib==1.4.2
+matplotlib==3.10.0
+matplotlib-inline==0.1.6 
+numpy==2.4.6
+pandas==2.2.2
+scikit-learn==1.6.1
+scipy==1.15.1
+seaborn==0.13.2
+shap==0.52.0 
+streamlit==1.58.0
+ 
+ 
+ 
+
